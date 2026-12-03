@@ -1,8 +1,8 @@
 class ResticAgeKey < Formula
   desc "Use asymmetric age keys instead of a password on your restic repository"
   homepage "https://github.com/josh/restic-age-key"
-  url "https://github.com/josh/restic-age-key/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "df5963b4d28b59137d06db6d74200a4fdc0ed0b53ab539a18ca69da8aeae9267"
+  url "https://github.com/josh/restic-age-key/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "51055f52b33664feb64edbbf6fcc080a5f064062ae07d75341620cd0ee84f8c2"
   license "MIT"
 
   depends_on "go" => :build
